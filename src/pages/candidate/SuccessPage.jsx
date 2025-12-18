@@ -1,6 +1,6 @@
 import React from 'react';
 import { CheckCircle } from 'lucide-react';
-import Header from '../components/Header';
+import Header from '../../components/common/Header';
 
 const SuccessPage = () => {
   return (
