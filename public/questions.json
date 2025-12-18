@@ -1,0 +1,41 @@
+{
+  "examTitle": "Anasol Frontend Developer Assessment",
+  "duration": 30,
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the output of 2 + '2' in JavaScript?",
+      "options": ["4", "22", "NaN", "Error"],
+      "correct": "22",
+      "category": "Technical"
+    },
+    {
+      "id": 2,
+      "text": "React is mainly used for building ___ ?",
+      "options": ["Database", "Connectivity", "User Interface", "Design Platform"],
+      "correct": "User Interface",
+      "category": "Technical"
+    },
+    {
+      "id": 3,
+      "text": "Find the missing number: 5, 10, 15, __, 25",
+      "options": ["20", "21", "19", "18"],
+      "correct": "20",
+      "category": "Aptitude"
+    },
+    {
+      "id": 4,
+      "text": "Which hook is used to handle side effects in React?",
+      "options": ["useState", "useEffect", "useReducer", "useRef"],
+      "correct": "useEffect",
+      "category": "Technical"
+    },
+    {
+      "id": 5,
+      "text": "If a train 100m long crosses a bridge 200m long in 30 seconds, what is the speed?",
+      "options": ["10 m/s", "20 m/s", "15 m/s", "25 m/s"],
+      "correct": "10 m/s",
+      "category": "Aptitude"
+    }
+  ]
+}
